@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
-import '/presentation/screens/home_screen.dart';
+import 'package:flutter_coincap_app_test/presentation/screens/home_screen.dart';
+
+import 'core/dio.dart';
 
 void main() {
-  runApp( const App());
+  WidgetsFlutterBinding.ensureInitialized();
+  setup();
+  runApp(const App());
 }
 
 class App extends StatelessWidget {
@@ -10,6 +14,6 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return HomeScreen();
+    return MaterialApp(home: HomeScreen());
   }
 }
