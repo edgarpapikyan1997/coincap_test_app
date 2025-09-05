@@ -7,10 +7,7 @@ import '../../utils/color_generator.dart';
 class CoinItem extends StatelessWidget {
   final Coin coin;
 
-  const CoinItem({
-    required this.coin,
-    super.key,
-  });
+  const CoinItem({required this.coin, super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +15,7 @@ class CoinItem extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 8.0),
       child: Container(
         padding: EdgeInsets.all(8),
-        height: 56,
+        height: 84,
         width: MediaQuery.of(context).size.width,
         child: Row(
           mainAxisAlignment: MainAxisAlignment.start,
@@ -28,13 +25,31 @@ class CoinItem extends StatelessWidget {
                 borderRadius: BorderRadius.circular(12),
                 color: randomColor().withValues(alpha: 0.2),
               ),
-              height: 42,
-              width: 42,
+              height: 56,
+              width: 56,
             ),
             const SizedBox(width: 16),
-            Expanded(child: Text(coin.name)),
+            Expanded(
+              child: Text(
+                coin.name,
+                overflow: TextOverflow.ellipsis,
+                maxLines: 1,
+                style: TextStyle(
+                  fontFamily: 'SFProText',
+                  fontSize: 17,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            ),
             Spacer(),
-            Text('\$${NumberFormatter.formatPrice(double.parse(coin.priceUsd ?? '0'))}')
+            Text(
+              '\$${NumberFormatter.formatPrice(double.parse(coin.priceUsd ?? '0'))}',
+              style: TextStyle(
+                fontFamily: 'SFProText',
+                fontSize: 17,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
           ],
         ),
       ),

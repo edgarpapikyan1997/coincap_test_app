@@ -43,6 +43,7 @@ dependencies:
 
   bloc: ^9.0.0
   get_it: ^8.2.0
+  flutter_launcher_icons: ^0.14.4
 
 dev_dependencies:
   flutter_test:
@@ -50,6 +51,8 @@ dev_dependencies:
   build_runner: ^2.7.1
   freezed: ^3.2.0
   json_serializable: ^6.11.0
+  flutter_native_splash: ^2.4.6
+
 
 
 
@@ -71,6 +74,16 @@ flutter:
   # the material Icons class.
   uses-material-design: true
 
+flutter_native_splash:
+  android: true
+  ios: true
+  web: false
+
+  image: assets/launch_icon/rocket_launch.png
+
+  android_12:
+    color: "#FFFFFF"
+    image: assets/launch_icon/rocket_launch.png
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg
@@ -87,6 +100,12 @@ flutter:
   # "family" key with the font family name, and a "fonts" key with a
   # list giving the asset and other descriptors for the font. For
   # example:
+  fonts:
+    - family: SFProText
+      fonts:
+        - asset: assets/fonts/sf_pro_text/SFProText-Regular.ttf
+        - asset: assets/fonts/sf_pro_text/SFProText-Medium.ttf
+        - asset: assets/fonts/sf_pro_text/SFProText-Light.ttf
   # fonts:
   #   - family: Schyler
   #     fonts:
@@ -101,3 +120,10 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/launch_icon/rocket_launch.png
+

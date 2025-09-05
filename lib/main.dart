@@ -5,6 +5,7 @@ import 'core/dio.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+
   setup();
   runApp(const App());
 }
@@ -14,6 +15,9 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: HomeScreen());
+    return MaterialApp(
+      theme: ThemeData(fontFamily: 'SFProText'),
+      home: HomeScreen(),
+    );
   }
 }
