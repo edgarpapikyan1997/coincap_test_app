@@ -67,6 +67,12 @@ dev_dependencies:
 # following page: https://dart.dev/tools/pub/pubspec
 
 # The following section is specific to Flutter packages.
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/launch_icon/rocket_launch.png
+  android: true
+  ios: true
+
 flutter:
 
   # The following line ensures that the Material Icons font is
@@ -74,16 +80,7 @@ flutter:
   # the material Icons class.
   uses-material-design: true
 
-flutter_native_splash:
-  android: true
-  ios: true
-  web: false
 
-  image: assets/launch_icon/rocket_launch.png
-
-  android_12:
-    color: "#FFFFFF"
-    image: assets/launch_icon/rocket_launch.png
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg
